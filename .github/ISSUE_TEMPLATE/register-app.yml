@@ -1,0 +1,52 @@
+name: Register an app
+description: Add your Agent CLI Hub app (in your own GitHub repository) to the registry.
+title: "Register app: "
+labels: ["register-app"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your repository needs `app.json` at the top and a **release** with `<id>.zip` (the app's files, `app.json`
+        at the top of the ZIP). A check runs automatically and, if it passes, opens a pull request that adds the app.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: https://github.com/owner/repository
+      placeholder: https://github.com/owner/my-app
+    validations:
+      required: true
+  - type: input
+    id: app-id
+    attributes:
+      label: App id (from app.json)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: ["연구·자동화", "3D·디지털트윈", "연동·서버", "생산성·관리"]
+    validations:
+      required: true
+  - type: input
+    id: tagline
+    attributes:
+      label: One-line tagline
+      placeholder: What it does, in one line
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for reviewers
+      description: Anything the app installs or connects to that reviewers should know.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checks
+      options:
+        - label: The repository and release contain no personal data, credentials or private paths.
+          required: true
+        - label: Settings hold everything machine- or person-specific; no defaults point at private servers.
+          required: true
+        - label: setup / start / stop / uninstall scripts only work inside the app folder and the folders the user chooses.
+          required: true

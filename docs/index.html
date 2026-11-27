@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCD App Store</title>
+<meta name="description" content="Add-on apps for the CCD hub (Agent CLI Hub): browse, install with ccd apps, register your own.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="store.css?v=3">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="CCD App Store"><img src="icon.svg" alt="" width="28" height="28"><span>CCD App Store</span></a>
+  <nav class="tabs" aria-label="sections"><span class="ink" aria-hidden="true"></span>
+    <a href="#/" data-nav="home" data-t="둘러보기">둘러보기</a>
+    <a href="#/register" data-nav="register" data-t="앱 등록">앱 등록</a>
+    <a href="#/how" data-nav="how" data-t="설치 방법">설치 방법</a>
+  </nav>
+  <span class="sp"></span>
+  <button type="button" class="tool" id="lang" aria-label="Language">EN</button>
+  <button type="button" class="tool" id="theme" aria-label="Theme">◐</button>
+</header>
+<main id="main" tabindex="-1"><p class="muted pad">Loading…</p></main>
+<footer class="foot"><span data-t="foot">각 앱은 작성자의 GitHub 저장소에 있습니다. 이 사이트는 목록만 보여줍니다.</span> · <a href="catalog.json">catalog.json</a></footer>
+<script src="store.js?v=3"></script>
+</body>
+</html>

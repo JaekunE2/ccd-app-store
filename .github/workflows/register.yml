@@ -1,0 +1,63 @@
+# A "Register an app" issue → validate the repository → pull request that adds it to docs/catalog.json.
+# A maintainer reviews and merges the PR; nothing is added without that merge.
+name: register-app
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  validate:
+    if: contains(github.event.issue.labels.*.name, 'register-app')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read the form
+        id: form
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          node -e '
+            const b = process.env.BODY || "";
+            const field = (h) => ((new RegExp("### " + h + "\\s*\\n+([^\\n#]+)").exec(b) || [])[1] || "").trim();
+            const out = { repo: field("Repository"), category: field("Category"), tagline: field("One-line tagline") };
+            if (out.tagline === "_No response_") out.tagline = "";
+            for (const [k, v] of Object.entries(out)) require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v.replace(/[\r\n]/g, " ")}\n`);
+          '
+      - name: Validate
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPO: ${{ steps.form.outputs.repo }}
+          CATEGORY: ${{ steps.form.outputs.category }}
+          TAGLINE: ${{ steps.form.outputs.tagline }}
+        run: |
+          set +e
+          node scripts/validate.js "$REPO" --category "$CATEGORY" --tagline "$TAGLINE" > entry.json 2> problems.txt
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Report problems
+        if: steps.check.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "The registry check failed:"; echo; cat problems.txt; echo; echo "Fix the repository or release and edit this issue to check again."; } > comment.md
+          gh issue comment ${{ github.event.issue.number }} --body-file comment.md
+          exit 1
+      - name: Add to the catalog
+        if: steps.check.outputs.code == '0'
+        run: node scripts/add-entry.js entry.json
+      - name: Open a pull request
+        if: steps.check.outputs.code == '0'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: register/${{ github.event.issue.number }}
+          commit-message: "registry: add app from #${{ github.event.issue.number }}"
+          title: "Register app (#${{ github.event.issue.number }})"
+          body: |
+            Validated by the registry check (app.json, release ZIP, SHA-256). Closes #${{ github.event.issue.number }}.
+          add-paths: docs/catalog.json
