@@ -1,125 +1,121 @@
 {
-  "registry": {
-    "name": "CCD App Store",
-    "about": "Add-on apps for the CCD hub (Agent CLI Hub). Each app lives in its author's own GitHub repository; this file only lists them.",
-    "submitUrl": "https://github.com/JaekunE2/ccd-app-store/issues/new?template=register-app.yml",
-    "schema": 1
+ "registry": {
+  "name": "CCD App Store",
+  "about": "Add-on apps for the CCD hub (Agent CLI Hub). Each app lives in its author's own GitHub repository; this file only lists them.",
+  "submitUrl": "https://github.com/JaekunE2/ccd-app-store/issues/new?template=register-app.yml",
+  "schema": 1
+ },
+ "apps": [
+  {
+   "id": "p3d-studio",
+   "name": "P3D Studio",
+   "author": "JaekunE2",
+   "tagline": "LiDAR point clouds, meshes and splats in the browser, with a cloud editor",
+   "description": "Point-cloud, mesh and 3D Gaussian Splatting viewer with a point-cloud editor (merge, align, crop, save).",
+   "category": "3D·디지털트윈",
+   "tags": [
+    "3D·디지털트윈",
+    "point cloud",
+    "3DGS",
+    "LiDAR"
+   ],
+   "repo": "https://github.com/JaekunE2/ccd-app-p3d-studio",
+   "asset": "p3d-studio.zip",
+   "ref": "v1.0.4",
+   "sha256": "f241449f36b2640728ca42907464133b4d214b920d216ca13fbe9b020e468bec",
+   "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-p3d-studio/v1.0.4/icon.svg",
+   "screenshots": [
+    "https://raw.githubusercontent.com/JaekunE2/ccd-app-p3d-studio/v1.0.4/screenshots/viewer.png",
+    "https://raw.githubusercontent.com/JaekunE2/ccd-app-p3d-studio/v1.0.4/screenshots/editor.png"
+   ],
+   "featured": true,
+   "verified": true,
+   "added": "2026-11-27",
+   "requires": {
+    "ccd": ">=1.0.0",
+    "plugins": [
+     "web-apps"
+    ]
+   }
   },
-  "apps": [
-    {
-      "id": "p3d-studio",
-      "name": "P3D Studio",
-      "author": "JaekunE2",
-      "tagline": "LiDAR point clouds, meshes and splats in the browser, with a cloud editor",
-      "description": "Point-cloud, mesh and 3D Gaussian Splatting viewer with a point-cloud editor (merge, align, crop, save).",
-      "category": "3D·디지털트윈",
-      "tags": [
-        "3D·디지털트윈",
-        "point cloud",
-        "3DGS",
-        "LiDAR"
-      ],
-      "repo": "https://github.com/JaekunE2/ccd-app-p3d-studio",
-      "asset": "p3d-studio.zip",
-      "ref": "v1.0.4",
-      "sha256": "",
-      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-p3d-studio/v1.0.4/icon.svg",
-      "screenshots": [
-        "https://raw.githubusercontent.com/JaekunE2/ccd-app-p3d-studio/v1.0.4/screenshots/viewer.png",
-        "https://raw.githubusercontent.com/JaekunE2/ccd-app-p3d-studio/v1.0.4/screenshots/editor.png"
-      ],
-      "featured": true,
-      "verified": false,
-      "draft": true,
-      "added": "2026-11-27",
-      "requires": {
-        "ccd": ">=1.0.0",
-        "plugins": [
-          "web-apps"
-        ]
-      }
-    },
-    {
-      "id": "research-harness",
-      "name": "Autonomous Research",
-      "author": "JaekunE2",
-      "tagline": "A director agent that takes a research direction to a reviewed paper draft",
-      "description": "Research harness for the hub's research view: phases, gates, hooks and limits for an autonomous director agent.",
-      "category": "연구·자동화",
-      "tags": [
-        "연구·자동화",
-        "agents",
-        "papers"
-      ],
-      "repo": "https://github.com/JaekunE2/ccd-app-research",
-      "asset": "research-harness.zip",
-      "ref": "v1.0.1",
-      "sha256": "",
-      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-research/v1.0.1/icon.svg",
-      "screenshots": [
-        "https://raw.githubusercontent.com/JaekunE2/ccd-app-research/v1.0.1/screenshots/research.png"
-      ],
-      "featured": true,
-      "verified": false,
-      "draft": true,
-      "added": "2026-11-27",
-      "requires": {
-        "ccd": ">=1.0.0"
-      }
-    },
-    {
-      "id": "hub-cleanup",
-      "name": "File Cleanup",
-      "author": "JaekunE2",
-      "tagline": "Duplicates and old versions to a restorable trash, with approvals",
-      "description": "Scans only the folders you choose; two-stage trash inside them; approvals before anything irreversible.",
-      "category": "생산성·관리",
-      "tags": [
-        "생산성·관리",
-        "disk",
-        "cleanup"
-      ],
-      "repo": "https://github.com/JaekunE2/ccd-app-file-cleanup",
-      "asset": "hub-cleanup.zip",
-      "ref": "v1.1.0",
-      "sha256": "",
-      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.1.0/icon.svg",
-      "screenshots": [
-        "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.1.0/screenshots/cleanup.png"
-      ],
-      "verified": false,
-      "draft": true,
-      "added": "2026-11-27",
-      "requires": {
-        "ccd": ">=1.0.0"
-      }
-    },
-    {
-      "id": "call-digest",
-      "name": "Call Digest",
-      "author": "JaekunE2",
-      "tagline": "Phone call recordings to transcripts and a daily digest",
-      "description": "Recordings folder or drive -> faster-whisper (hub GPU queue) or a command backend -> one digest per day through ccd llm / ccd gpt.",
-      "category": "생산성·관리",
-      "tags": [
-        "생산성·관리",
-        "calls",
-        "speech-to-text"
-      ],
-      "repo": "https://github.com/JaekunE2/ccd-app-call-digest",
-      "asset": "call-digest.zip",
-      "ref": "v1.1.0",
-      "sha256": "",
-      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-call-digest/v1.1.0/icon.svg",
-      "screenshots": [
-        "https://raw.githubusercontent.com/JaekunE2/ccd-app-call-digest/v1.1.0/screenshots/calls.png"
-      ],
-      "requires": {
-        "ccd": ">=1.0.0"
-      },
-      "verified": false,
-      "draft": true,
-      "added": "2026-11-27"
-    }
-  ]
+  {
+   "id": "research-harness",
+   "name": "Autonomous Research",
+   "author": "JaekunE2",
+   "tagline": "A director agent that takes a research direction to a reviewed paper draft",
+   "description": "Research harness for the hub's research view: phases, gates, hooks and limits for an autonomous director agent.",
+   "category": "연구·자동화",
+   "tags": [
+    "연구·자동화",
+    "agents",
+    "papers"
+   ],
+   "repo": "https://github.com/JaekunE2/ccd-app-research",
+   "asset": "research-harness.zip",
+   "ref": "v1.0.1",
+   "sha256": "d8c6243c42abf15d8c59c91512cb5fab2ca757587fb572a1a1941f8caddc9dc4",
+   "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-research/v1.0.1/icon.svg",
+   "screenshots": [
+    "https://raw.githubusercontent.com/JaekunE2/ccd-app-research/v1.0.1/screenshots/research.png"
+   ],
+   "featured": true,
+   "verified": true,
+   "added": "2026-11-27",
+   "requires": {
+    "ccd": ">=1.0.0"
+   }
+  },
+  {
+   "id": "hub-cleanup",
+   "name": "File Cleanup",
+   "author": "JaekunE2",
+   "tagline": "Duplicates and old versions to a restorable trash, with approvals",
+   "description": "Scans only the folders you choose; two-stage trash inside them; approvals before anything irreversible.",
+   "category": "생산성·관리",
+   "tags": [
+    "생산성·관리",
+    "disk",
+    "cleanup"
+   ],
+   "repo": "https://github.com/JaekunE2/ccd-app-file-cleanup",
+   "asset": "hub-cleanup.zip",
+   "ref": "v1.1.0",
+   "sha256": "f4448280ccacf3f40e742d55bdccd7545744546814c9f6598bc4d5f2e0721190",
+   "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.1.0/icon.svg",
+   "screenshots": [
+    "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.1.0/screenshots/cleanup.png"
+   ],
+   "verified": true,
+   "added": "2026-11-27",
+   "requires": {
+    "ccd": ">=1.0.0"
+   }
+  },
+  {
+   "id": "call-digest",
+   "name": "Call Digest",
+   "author": "JaekunE2",
+   "tagline": "Phone call recordings to transcripts and a daily digest",
+   "description": "Recordings folder or drive -> faster-whisper (hub GPU queue) or a command backend -> one digest per day through ccd llm / ccd gpt.",
+   "category": "생산성·관리",
+   "tags": [
+    "생산성·관리",
+    "calls",
+    "speech-to-text"
+   ],
+   "repo": "https://github.com/JaekunE2/ccd-app-call-digest",
+   "asset": "call-digest.zip",
+   "ref": "v1.1.0",
+   "sha256": "91a3c20c3e0d76b93377e957c31b06055221ddebfde6e53df0bbfc8b4d4ecf1c",
+   "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-call-digest/v1.1.0/icon.svg",
+   "screenshots": [
+    "https://raw.githubusercontent.com/JaekunE2/ccd-app-call-digest/v1.1.0/screenshots/calls.png"
+   ],
+   "requires": {
+    "ccd": ">=1.0.0"
+   },
+   "verified": true,
+   "added": "2026-11-27"
+  }
+ ]
 }

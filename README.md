@@ -159,7 +159,7 @@ release). `installs` is shown only when the registry actually has a number; ther
 ## Reference apps
 
 P3D Studio (3D viewer and point-cloud editor), Autonomous Research (research harness), File Cleanup (two-stage trash
-with approvals), Call Digest (call recordings to a daily digest). They are listed as drafts until their repositories are
+with approvals), Call Digest (call recordings to a daily digest). They were listed as drafts until their repositories were
 published.
 
 ## License
