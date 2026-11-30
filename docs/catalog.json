@@ -74,18 +74,18 @@
       ],
       "repo": "https://github.com/JaekunE2/ccd-app-file-cleanup",
       "asset": "hub-cleanup.zip",
-      "ref": "v1.2.1",
-      "sha256": "eb0bd2ea127e128c8b85bb76cfe5a7e81f3a199e6ca853e3b09b9f16dc4309dd",
-      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.2.1/icon.svg",
+      "ref": "v1.3.0",
+      "sha256": "03298a2628dd7c25bde12758adeaaf1cbc88108892469f8952e97d96fba37899",
+      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.3.0/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.2.1/screenshots/cleanup.png"
+        "https://raw.githubusercontent.com/JaekunE2/ccd-app-file-cleanup/v1.3.0/screenshots/cleanup.png"
       ],
       "verified": true,
       "added": "2026-11-27",
       "requires": {
         "ccd": ">=1.0.0"
       },
-      "updated": "2026-11-30T14:53:31Z",
+      "updated": "2026-11-30T15:30:18Z",
       "featured": false
     },
     {
