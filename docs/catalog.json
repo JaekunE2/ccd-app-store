@@ -158,9 +158,9 @@
         "mcp"
       ],
       "repo": "https://github.com/arscabar/chatgpt-dots-app",
-      "asset": "chatgpt-dots-1.1.2.zip",
-      "ref": "v1.1.2",
-      "sha256": "6cd16b026220d518aeb017dbe3c1ca58fda60dc77f4d02b2d6d9d45ba5293c88",
+      "asset": "chatgpt-dots-1.2.0.zip",
+      "ref": "v1.2.0",
+      "sha256": "51cd6dbbb4675d547e55cf0ae428b57d3dd10975d990c031183efc890f442974",
       "requires": {
         "ccd": ">=1.0.0"
       },
