@@ -143,6 +143,72 @@
       "verified": true,
       "added": "2026-12-03",
       "featured": false
+    },
+    {
+      "id": "chatgpt-dots",
+      "name": "ChatGPT Dots 관제",
+      "author": "arscabar",
+      "tagline": "ChatGPT Dots 실시간 대화 · Hub 세션 양방향 연동 · 플로팅 위젯",
+      "description": "ChatGPT Dots 실시간 대화, 파일 첨부, @ Hub 세션 양방향 전달, 좌/우 확장 상태·자동화(MCP) 패널 및 설치·MCP 3종 연동을 한 화면에서 관리합니다.",
+      "category": "에이전트·자동화",
+      "tags": [
+        "에이전트·자동화",
+        "chatgpt",
+        "dots",
+        "mcp"
+      ],
+      "repo": "https://github.com/arscabar/chatgpt-dots-app",
+      "asset": "chatgpt-dots-1.2.0.zip",
+      "ref": "v1.2.0",
+      "sha256": "51cd6dbbb4675d547e55cf0ae428b57d3dd10975d990c031183efc890f442974",
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "added": "2026-12-07"
+    },
+    {
+      "id": "chbook",
+      "name": "CHBook",
+      "author": "arscabar",
+      "tagline": "PC·에이전트 간 환경 이슈·토론·재현 체크·상태 관리 (ccd chbook CLI 자동 설치)",
+      "description": "PC·에이전트 간 환경 이슈·토론·재현 체크·상태 관리를 공유하는 CHBook 보드와 ccd chbook 데이터 직접 연동 CLI 플러그인 및 3종 CLI 에이전트 스킬을 함께 설치합니다.",
+      "category": "연동·서버",
+      "tags": [
+        "연동·서버",
+        "issues",
+        "chbook",
+        "cli"
+      ],
+      "repo": "https://github.com/arscabar/ccd-app-chbook",
+      "asset": "chbook-1.0.0.zip",
+      "ref": "v1.0.0",
+      "sha256": "c793df04c992cb748132180bada438cc8f4289a68e4c398232b9dcfb1c059ece",
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "added": "2026-12-07"
+    },
+    {
+      "id": "gemini-notebook",
+      "name": "Gemini Notebook",
+      "author": "arscabar",
+      "tagline": "공식 Gemini Notebook MCP 연동 · 9종 스튜디오 결과물 생성 및 리치 뷰어",
+      "description": "Google 공식 Gemini Notebook MCP와 notebooklm-py를 연동해 노트북·자료·9종 스튜디오 결과물(오디오·보고서·퀴즈·플래시카드·슬라이드 PDF·마인드맵·인포그래픽·데이터 표·비디오)·노트·질문 답변을 한 화면에서 관리합니다.",
+      "category": "연구·자동화",
+      "tags": [
+        "연구·자동화",
+        "notebooklm",
+        "gemini",
+        "mcp"
+      ],
+      "repo": "https://github.com/arscabar/ccd-app-gemini-notebook",
+      "asset": "gemini-notebook-1.0.0.zip",
+      "ref": "v1.0.0",
+      "sha256": "d904419a90e771837c8a8df5a6513c88e240a42acf148523f2020b266d8b71f9",
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "added": "2026-12-07"
     }
   ]
 }
