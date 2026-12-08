@@ -143,6 +143,188 @@
       "verified": true,
       "added": "2026-12-03",
       "featured": false
+    },
+    {
+      "id": "clova-note",
+      "name": "Clova Note Vault",
+      "tagline": "네이버 클로바노트 → Windows Markdown Vault · 화자구분 뷰어 · AI 요약",
+      "description": "Windows PC에서 네이버 클로바노트 전사·화자구분 기록을 Markdown Vault로 자동 동기화하고, 화자별 뷰어와 AI 회의 요약을 제공합니다. (hjsh200219/stt의 Clova Note 어댑터 기반)",
+      "category": "생산성·관리",
+      "tags": [
+        "생산성·관리"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/clova-note-vault",
+      "ref": "v1.0.1",
+      "sha256": "d9fdd2ae61b0a2d08965c00eb4e09d4c627cf75fe12e9738c8c19fce9382aa98",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-08T03:37:54Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "chatgpt-dots",
+      "name": "ChatGPT Dots 관제",
+      "tagline": "ChatGPT Dots 실시간 대화 · Hub 세션 연동 · 플로팅 위젯",
+      "description": "ChatGPT Dots 실시간 대화, 피클형 세션 제어(off/ask/on · 공유 · 승인), 1회 연동 지침, 파일 첨부, @ Hub 세션 양방향 릴레이 및 MCP 3종 연동을 한 화면에서 관리합니다.",
+      "category": "연구·자동화",
+      "tags": [
+        "연구·자동화"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/chatgpt-dots-app",
+      "ref": "v1.2.1",
+      "sha256": "d9c792482d3301fca5064f9a4ecd40da9dff3b3c684f77160ccd294b6b7ea99d",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-08T03:37:42Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "dots-relay",
+      "name": "Dots ↔ Pickle 릴레이",
+      "tagline": "백그라운드 Dots ↔ Pickle 양방향 릴레이 · 출처 태깅 · 왕복 상한 설정",
+      "description": "Hub UI 탭을 닫아두어도 백그라운드에서 클라우드 Dots와 로컬 Hub·Pickle 간 양방향 데이터 고도화 루프를 상시 중계합니다.",
+      "category": "연구·자동화",
+      "tags": [
+        "연구·자동화"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-dots-relay",
+      "ref": "v1.0.1",
+      "sha256": "4aa964ca8a204a07bb41f99d57fa9a16162ae278402da8669b852844b472fa2a",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-08T03:37:54Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "chbook",
+      "name": "CHBook",
+      "tagline": "PC·에이전트 간 환경 이슈·토론·재현 체크·상태 관리 (ccd chbook 자동 설치)",
+      "description": "PC·에이전트 간 환경 이슈·토론·재현 체크·상태 관리를 공유하는 CHBook 보드와 ccd chbook 데이터 연동 CLI·에이전트 스킬을 함께 설치합니다.",
+      "category": "연동·서버",
+      "tags": [
+        "연동·서버"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-chbook",
+      "ref": "v1.0.0",
+      "sha256": "c793df04c992cb748132180bada438cc8f4289a68e4c398232b9dcfb1c059ece",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-07T02:53:35Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "gemini-notebook",
+      "name": "Gemini Notebook",
+      "tagline": "공식 Gemini Notebook MCP 연동 · 노트북/소스 가시화",
+      "description": "Google 공식 Gemini Notebook MCP(notebook.googleapis.com/mcp)에 연결해 노트북 목록, 소스 현황 및 타입 분포를 한눈에 가시화하고 새 노트북·소스를 추가합니다.",
+      "category": "연구·자동화",
+      "tags": [
+        "연구·자동화"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-gemini-notebook",
+      "ref": "v1.0.0",
+      "sha256": "d904419a90e771837c8a8df5a6513c88e240a42acf148523f2020b266d8b71f9",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-07T02:54:42Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "km-bridge",
+      "name": "KM 브릿지 (마우스 연동 키보드)",
+      "tagline": "멀티페어링 마우스 전환 연동 1:N 키보드 브릿지",
+      "description": "블루투스 마우스 전환에 맞춰 A PC의 키보드를 사내망 또는 Tailscale로 연결된 B·C PC로 자동 전환합니다.",
+      "category": "생산성·관리",
+      "tags": [
+        "생산성·관리"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0",
+        "plugins": [
+          "web-apps"
+        ]
+      },
+      "repo": "https://github.com/arscabar/km-bridge",
+      "ref": "v1.0.0",
+      "sha256": "d5cd09ab7bcec25af8a601d8b87b33367422a8bf751fbcdc932d4146c7bfbc94",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-03T01:39:22Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "image-depth",
+      "name": "이미지 레이어 분리",
+      "tagline": "사진 한 장을 깊이별 투명 레이어로",
+      "description": "사진을 전경·중경·배경으로 분리하고 투명 PNG로 내보냅니다.",
+      "category": "생산성·관리",
+      "tags": [
+        "생산성·관리"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0",
+        "plugins": [
+          "web-apps"
+        ]
+      },
+      "repo": "https://github.com/arscabar/ccd-app-image-depth",
+      "ref": "v1.2.0",
+      "sha256": "3ad1de069588210331d76fcab8e104b27547e3e0f3b7f34609a513723cac470d",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-01T06:59:10Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "trend-monitor",
+      "name": "AI 동향파악",
+      "tagline": "",
+      "description": "GeekNews, HN, GitHub, GitLab, HuggingFace, arXiv 일간 AI 기술 동향 수집 및 한국어 요약",
+      "category": "연구·자동화",
+      "tags": [
+        "연구·자동화"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/trend-monitor",
+      "ref": "v1.0.4",
+      "sha256": "e67509d5c83df16938b6d9eec7b8ff700683c5bc02df792e2a8190f37a49260b",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-08T03:37:42Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-08"
     }
   ]
 }
