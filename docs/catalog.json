@@ -157,11 +157,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/clova-note-vault",
-      "ref": "v1.0.5",
-      "sha256": "d158d5a2040891e98d4cf73f29a78f08fc3eeaf2f102855ff5934c070e72e54e",
+      "ref": "v1.0.6",
+      "sha256": "c5c007014b132d895c70f067e149d0a34f3e6f21c621bb7274245c1f0b0c8319",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-08T04:25:11Z",
+      "updated": "2026-12-08T04:37:17Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
