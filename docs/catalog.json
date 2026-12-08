@@ -270,11 +270,11 @@
         ]
       },
       "repo": "https://github.com/arscabar/km-bridge",
-      "ref": "v1.0.0",
-      "sha256": "d5cd09ab7bcec25af8a601d8b87b33367422a8bf751fbcdc932d4146c7bfbc94",
+      "ref": "v1.0.1",
+      "sha256": "a137726da0c3d9ac730a86cc766d7a8491f8a7e787608e887e87eb70227dcd47",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-03T01:39:22Z",
+      "updated": "2026-12-08T03:42:13Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
