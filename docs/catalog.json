@@ -143,6 +143,36 @@
       "verified": true,
       "added": "2026-12-03",
       "featured": false
+    },
+    {
+      "id": "signal-hud",
+      "name": "Signal HUD",
+      "tagline": "직접 처리와 세션 위임을 한 화면에서 · 음성 인식 위치와 모델 선택",
+      "description": "목소리로 허브 세션을 찾아 일을 맡기고 답을 받습니다. HUD에서 직접 검색하고 파일을 만들 수 있습니다. 음성 인식은 허브 PC 또는 지정한 Linux GPU 서버에서 처리합니다.",
+      "category": "생산성·관리",
+      "tags": [
+        "생산성·관리"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0",
+        "plugins": [
+          "web-apps"
+        ]
+      },
+      "repo": "https://github.com/arscabar/ccd-app-signal-hud",
+      "asset": "signal-hud.zip",
+      "ref": "v0.6.0",
+      "sha256": "138d7fb7557f5f2ec87abac9ef46bf0263b1b3d412eaa3da0a4c2f10cc19ea48",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-signal-hud/v0.6.0/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/arscabar/ccd-app-signal-hud/v0.6.0/screenshots/desktop.png",
+        "https://raw.githubusercontent.com/arscabar/ccd-app-signal-hud/v0.6.0/screenshots/mobile.png"
+      ],
+      "updated": "2026-12-12T08:33:15Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-12",
+      "featured": false
     }
   ]
 }
