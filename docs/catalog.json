@@ -20,14 +20,14 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-ai-relay",
       "asset": "ai-relay.zip",
-      "ref": "v1.0.1",
-      "sha256": "2b43a3721e46bed320279ffd753750dd6b6564bb958f935f89565303c79cdc38",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.1/icon.svg",
+      "ref": "v1.0.2",
+      "sha256": "e14990ac5bb8f2a6c05ebf9d21dbc7aa1f6bf3876a33bb02277fd3fb9863801a",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.1/screenshots/chat.png",
-        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.1/screenshots/preferences.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/chat.png",
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/preferences.png"
       ],
-      "updated": "2026-12-14T03:13:37Z",
+      "updated": "2026-12-14T06:57:29Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
@@ -153,13 +153,13 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-muse-dots",
       "asset": "muse-dots.zip",
-      "ref": "v0.2.3",
-      "sha256": "c2f93e5b36a2f5ada3f2527825e439829ca39d6ade273ae7fcfe81ae6d46e680",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.3/icon.svg",
+      "ref": "v0.2.4",
+      "sha256": "7cccc112a9cb1bbd04b6e407d7d89051dc077066e169bcf1cf06eb4f28423fb4",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.4/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.3/screenshots/chat.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.4/screenshots/chat.png"
       ],
-      "updated": "2026-12-14T03:28:50Z",
+      "updated": "2026-12-14T06:57:24Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
