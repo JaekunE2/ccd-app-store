@@ -153,13 +153,13 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-muse-dots",
       "asset": "muse-dots.zip",
-      "ref": "v0.2.2",
-      "sha256": "e8f1e88590b50319df56f6476db0bf4ceaa80b4baec4451129828856f49c59f2",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.2/icon.svg",
+      "ref": "v0.2.3",
+      "sha256": "c2f93e5b36a2f5ada3f2527825e439829ca39d6ade273ae7fcfe81ae6d46e680",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.3/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.2/screenshots/chat.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.3/screenshots/chat.png"
       ],
-      "updated": "2026-12-14T03:13:31Z",
+      "updated": "2026-12-14T03:28:50Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
