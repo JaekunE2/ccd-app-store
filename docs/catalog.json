@@ -7,6 +7,33 @@
   },
   "apps": [
     {
+      "id": "ai-relay",
+      "name": "AI Relay",
+      "tagline": "닷 · Muse · 피클 통합 대화와 원격 설정",
+      "description": "닷·Muse·피클을 한 창에서 호출하고 닷과 Muse의 원격 접속 범위를 관리합니다.",
+      "category": "연동·서버",
+      "tags": [
+        "연동·서버"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-ai-relay",
+      "asset": "ai-relay.zip",
+      "ref": "v1.0.1",
+      "sha256": "2b43a3721e46bed320279ffd753750dd6b6564bb958f935f89565303c79cdc38",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.1/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.1/screenshots/chat.png",
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.1/screenshots/preferences.png"
+      ],
+      "updated": "2026-12-14T03:13:37Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-14",
+      "featured": false
+    },
+    {
       "id": "research-harness",
       "name": "Autonomous Research",
       "author": "JaekunE2",
@@ -60,6 +87,30 @@
       "added": "2026-11-27"
     },
     {
+      "id": "dots-relay",
+      "name": "Dots ↔ Pickle 릴레이",
+      "tagline": "백그라운드 Dots ↔ Pickle 양방향 릴레이 · 출처 태깅 · 왕복 상한 설정",
+      "description": "Hub UI 탭을 닫아두어도 백그라운드에서 클라우드 Dots와 로컬 Hub·Pickle 간 양방향 데이터 고도화 루프를 상시 중계합니다.",
+      "category": "연구·자동화",
+      "tags": [
+        "연구·자동화"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-dots-relay",
+      "asset": "dots-relay.zip",
+      "ref": "v1.0.2",
+      "sha256": "7cab2f5efb2f36302afa5da08d9efa79feb49f2e5fe37c5aa5472100e51b9565",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-14T03:08:34Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-14",
+      "featured": false
+    },
+    {
       "id": "hub-cleanup",
       "name": "File Cleanup",
       "author": "JaekunE2",
@@ -86,6 +137,32 @@
         "ccd": ">=1.0.0"
       },
       "updated": "2026-11-30T15:30:18Z",
+      "featured": false
+    },
+    {
+      "id": "muse-dots",
+      "name": "Muse",
+      "tagline": "Muse 웹 로그인과 대화",
+      "description": "전용 Chrome 프로필로 Muse 웹에 로그인하고 대화합니다. 비공식 연동입니다.",
+      "category": "생산성·관리",
+      "tags": [
+        "생산성·관리"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-muse-dots",
+      "asset": "muse-dots.zip",
+      "ref": "v0.2.2",
+      "sha256": "e8f1e88590b50319df56f6476db0bf4ceaa80b4baec4451129828856f49c59f2",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.2/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.2/screenshots/chat.png"
+      ],
+      "updated": "2026-12-14T03:13:31Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-14",
       "featured": false
     },
     {
